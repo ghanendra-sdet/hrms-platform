@@ -7,8 +7,7 @@
 > module — the portal employees use to log in and manage their own personal details.
 >
 > All content here uses **generic/sample data only**. No client names, company names, or
-> confidential/production information appear anywhere. Dates and timelines are placeholders —
-> update `[Timeline]` before publishing.
+> confidential/production information appear anywhere.
 >
 > 📍 **New here?** [`docs/README.md`](./docs/README.md) is a documentation map — it answers what
 > this is, how it works, who's involved, and what it depends on, with a suggested reading order
@@ -81,8 +80,6 @@ module, with API-level validation support.
 - Validated file upload constraints (accepted formats, size limits) for profile picture uploads
 - Raised and managed defects in JIRA, keeping critical defects out of production across payroll
   and compliance-adjacent modules
-
-**Timeline:** `[Add Duration]`
 
 ---
 
